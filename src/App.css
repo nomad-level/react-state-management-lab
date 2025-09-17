@@ -2,6 +2,7 @@
 ul {
   display: flex;
   flex-wrap: wrap;
+  flex-direction: row;
 }
 
 li {
@@ -11,7 +12,6 @@ li {
   border: whitesmoke 3px solid;
   border-radius: 8px;
 }
-
 
 
 
