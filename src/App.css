@@ -1,8 +1,5 @@
-#root {
-  margin: 16px;
-}
 
-
+ul {
   display: flex;
   flex-wrap: wrap;
 }
@@ -14,4 +11,36 @@ li {
   border: whitesmoke 3px solid;
   border-radius: 8px;
 }
-.logo.react:hover {
+
+
+
+
+img {
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+button {
+  background: #181c20;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  margin-top: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #333;
+}
+
+h1, h2, h3 {
+  color: #fff;
+}
+
+p {
+  color: #ccc;
+}
+
+/* Removed duplicate #root and li, misplaced flex properties, and empty .logo.react:hover */
